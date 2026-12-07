@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T07:45:00Z",
+  "generated_at": "2026-12-07T08:25:51Z",
   "total": 64,
   "types": [
     "macro",
@@ -283,8 +283,8 @@
       ],
       "frequency": "daily",
       "history_from": "1982-09-27",
-      "updated_at": "2026-12-05",
-      "sample_count": 16141,
+      "updated_at": "2026-12-06",
+      "sample_count": 16142,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/inflation_monetary.csv"
     },
     {
@@ -433,8 +433,8 @@
       ],
       "frequency": "daily",
       "history_from": "2019-10-07",
-      "updated_at": "2026-12-04",
-      "sample_count": 1870,
+      "updated_at": "2026-12-07",
+      "sample_count": 1871,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/putcall_cboe.csv"
     },
     {
