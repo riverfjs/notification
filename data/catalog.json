@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T15:18:41Z",
+  "generated_at": "2026-12-12T14:56:09Z",
   "total": 64,
   "types": [
     "macro",
@@ -107,8 +107,8 @@
       ],
       "frequency": "daily",
       "history_from": "1913-01-01",
-      "updated_at": "2026-12-10",
-      "sample_count": 7788,
+      "updated_at": "2026-12-11",
+      "sample_count": 7789,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/copper_gold_ppi.csv"
     },
     {
@@ -136,8 +136,8 @@
       ],
       "frequency": "weekly",
       "history_from": "1986-01-15",
-      "updated_at": "2026-12-01",
-      "sample_count": 1946,
+      "updated_at": "2026-12-08",
+      "sample_count": 1947,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/cot_legacy.csv"
     },
     {
@@ -156,8 +156,8 @@
       ],
       "frequency": "weekly",
       "history_from": "2006-06-13",
-      "updated_at": "2026-12-01",
-      "sample_count": 1069,
+      "updated_at": "2026-12-08",
+      "sample_count": 1070,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/cot_nasdaq100.csv"
     },
     {
@@ -176,8 +176,8 @@
       ],
       "frequency": "weekly",
       "history_from": "2006-06-13",
-      "updated_at": "2026-12-01",
-      "sample_count": 1069,
+      "updated_at": "2026-12-08",
+      "sample_count": 1070,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/cot_sp500.csv"
     },
     {
@@ -283,8 +283,8 @@
       ],
       "frequency": "daily",
       "history_from": "1982-09-27",
-      "updated_at": "2026-12-11",
-      "sample_count": 16147,
+      "updated_at": "2026-12-12",
+      "sample_count": 16148,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/inflation_monetary.csv"
     },
     {
@@ -452,8 +452,8 @@
       ],
       "frequency": "daily",
       "history_from": "1954-07-01",
-      "updated_at": "2026-12-10",
-      "sample_count": 26461,
+      "updated_at": "2026-12-11",
+      "sample_count": 26462,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/macro/rates.csv"
     },
     {
@@ -611,8 +611,8 @@
       ],
       "frequency": "daily",
       "history_from": "2000-08-30",
-      "updated_at": "2026-12-10",
-      "sample_count": 6623,
+      "updated_at": "2026-12-11",
+      "sample_count": 6624,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/spot/COPPER.csv"
     },
     {
@@ -949,8 +949,8 @@
       ],
       "frequency": "daily",
       "history_from": "1986-05-19",
-      "updated_at": "2026-12-10",
-      "sample_count": 10220,
+      "updated_at": "2026-12-11",
+      "sample_count": 10221,
       "data_url": "https://raw.githubusercontent.com/riverfjs/notification/main/data/tickers/VUSTX.csv"
     },
     {
